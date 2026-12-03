@@ -1,5 +1,6 @@
 package app.fyfix.patches.vneditor.ads
 
+import app.morphe.patcher.extensions.InstructionExtensions.addInstructions
 import app.morphe.patcher.patch.bytecodePatch
 import app.fyfix.patches.vneditor.shared.Constants.COMPATIBILITY_VN
 
