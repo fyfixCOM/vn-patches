@@ -49,6 +49,8 @@ You need the original VN `.apkm` (e.g. from APKMirror) — Morphe Manager walks 
 
 &nbsp;
 
+<!-- PATCHES_END -->
+
 ## 🗺️ Roadmap
 
 The features below are the most requested ones from the community (patch-request boards
