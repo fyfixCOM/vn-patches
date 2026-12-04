@@ -42,11 +42,11 @@ You need the original VN `.apkm` (e.g. from APKMirror) — Morphe Manager walks 
 ## 🩹 Patches list
 
 <!-- PATCHES_START -->
-> **[v1.1.0](https://github.com/fyfixCOM/vn-patches/releases/tag/v1.1.0)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`main`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**4 patches** across **1 app**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
+> **[v1.2.0-dev.1](https://github.com/fyfixCOM/vn-patches/releases/tag/v1.2.0-dev.1)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`dev`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**6 patches** across **1 app**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
 
 | # | App | Patches | Version | Package |
 |---|---|---|---|---|
-| 1 | [**VN**](PATCHES.md#vn-comfrontrowvlog) | 4 | `2.12.0` | [`com.frontrow.vlog`](https://play.google.com/store/apps/details?id=com.frontrow.vlog) |
+| 1 | [**VN**](PATCHES.md#vn-comfrontrowvlog) | 6 | `2.12.0`, `2.20.0`, `2.22.1`, `2.26.2` | [`com.frontrow.vlog`](https://play.google.com/store/apps/details?id=com.frontrow.vlog) |
 <!-- PATCHES_END -->
 
 ## 🗺️ Roadmap
