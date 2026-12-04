@@ -1,3 +1,9 @@
+## [1.2.0-dev.2](https://github.com/fyfixCOM/vn-patches/compare/v1.2.0-dev.1...v1.2.0-dev.2) (2026-12-04)
+
+### 🐛 Bug Fixes
+
+* **build:** pass GITHUB_TOKEN to Gradle for GitHub Packages resolution ([6c72d62](https://github.com/fyfixCOM/vn-patches/commit/6c72d625d3eaf198af6f7abb0a952abbe23c1081))
+
 ## [1.2.0-dev.1](https://github.com/fyfixCOM/vn-patches/compare/v1.1.0...v1.2.0-dev.1) (2026-12-04)
 
 ### ✨ New Features
