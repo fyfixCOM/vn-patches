@@ -1,3 +1,15 @@
+## 1.1.0 (2026-12-04)
+
+### ✨ New Features
+
+* standalone **Hide Pro tab & upgrade prompts** patch — hide the Pro/crown entry point without unlocking anything
+
+### 🔧 Improvements
+
+* broader ad & analytics SDK coverage: ironSource/LevelPlay, Chartboost, InMobi, Tapjoy, Yandex AppMetrica
+* manifest hardening: 15 more tracking broadcast-receiver prefixes and Google Analytics ADID/SSAID opt-outs
+* modular premium patch: UI hiding decoupled from the entitlement unlock
+
 ## 1.0.0 (2026-12-03)
 
 ### ✨ New Features

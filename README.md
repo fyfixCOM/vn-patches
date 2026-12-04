@@ -12,10 +12,12 @@ advertising and tracking. Everything happens locally on your device when you pat
 
 - **Unlock VN Premium** — premium filters, effects, transitions, templates, fonts and
   stickers, custom LUT (`.cube`) import, chroma key and mask tools, project folders,
-  project and sharing limits, export presets, and a clean UI without the Pro tab or
-  upgrade prompts.
+  project and sharing limits, and export presets.
+- **Hide Pro tab & upgrade prompts** — removes the Pro/crown entry point from the
+  bottom navigation. Works standalone, without unlocking anything.
 - **Disable ad & analytics SDKs** — Google Mobile Ads, Meta Audience Network, Pangle,
-  Unity Ads, Vungle, AppLovin and common attribution/analytics SDKs are kept dormant.
+  Unity Ads, Vungle, AppLovin, ironSource/LevelPlay, Chartboost, InMobi, Tapjoy,
+  Yandex AppMetrica and common attribution/analytics SDKs are kept dormant.
 - **Reduce tracking (manifest opt-outs)** — first-party analytics opt-outs plus tracking
   broadcast receivers disabled, crash-safe by design.
 
@@ -36,11 +38,11 @@ You need the original VN `.apkm` (e.g. from APKMirror) — Morphe Manager walks 
 ## 🩹 Patches list
 
 <!-- PATCHES_START -->
-> **[v1.0.0](https://github.com/fyfixCOM/vn-patches/releases/tag/v1.0.0)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`main`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**3 patches** across **1 app**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
+> **[v1.1.0](https://github.com/fyfixCOM/vn-patches/releases/tag/v1.1.0)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`main`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**4 patches** across **1 app**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
 
 | # | App | Patches | Version | Package |
 |---|---|---|---|---|
-| 1 | [**VN**](PATCHES.md#vn-comfrontrowvlog) | 3 | `2.12.0` | [`com.frontrow.vlog`](https://play.google.com/store/apps/details?id=com.frontrow.vlog) |
+| 1 | [**VN**](PATCHES.md#vn-comfrontrowvlog) | 4 | `2.12.0` | [`com.frontrow.vlog`](https://play.google.com/store/apps/details?id=com.frontrow.vlog) |
 <!-- PATCHES_END -->
 
 ## 🗺️ Roadmap
@@ -55,6 +57,7 @@ releases before they can ship as patches — tracked in
 | Premium assets & tools (filters, LUT import, chroma key, masks, fonts) | ✅ shipped (Unlock VN Premium) |
 | Ad-free editing | ✅ shipped (Disable ad & analytics SDKs) |
 | Tracking & telemetry reduction | ✅ shipped (Reduce tracking) |
+| Hide Pro tab & upgrade prompts | ✅ shipped (Hide Pro tab & upgrade prompts) |
 | Hide export review/rating nags | 🔜 planned |
 | Remove "Made with VN" ending card generator | 🔜 planned |
 | Disable in-app update prompts | 🔜 planned |
