@@ -1,3 +1,9 @@
+## [1.2.1](https://github.com/fyfixCOM/vn-patches/compare/v1.2.0...v1.2.1) (2026-12-06)
+
+### 🐛 Bug Fixes
+
+* **vn:** match premium gates structurally so 2.26.2 unlocks again ([191d1bc](https://github.com/fyfixCOM/vn-patches/commit/191d1bc445e915e777670fae93cb73e4e9916c8f)), closes [#2](https://github.com/fyfixCOM/vn-patches/issues/2) [#2](https://github.com/fyfixCOM/vn-patches/issues/2)
+
 ## [1.2.0](https://github.com/fyfixCOM/vn-patches/compare/v1.1.0...v1.2.0) (2026-12-04)
 
 ### ✨ New Features
